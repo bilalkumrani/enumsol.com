@@ -214,7 +214,7 @@ document.querySelector('#app').innerHTML = `
               © ${new Date().getFullYear()} Enumsol Engineering. All rights reserved.
             </p>
             <div style="display: flex; gap: 1.5rem; margin-top: 1rem; justify-content: flex-end;">
-              <a href="mailto:info@enumsol.com" class="nav-link">info@enumsol.com</a>
+              <a href="mailto:Bilal@enumsol.com" class="nav-link">Bilal@enumsol.com</a>
               <a href="#" class="nav-link">LinkedIn</a>
               <a href="#" class="nav-link">GitHub</a>
               <a href="#" class="nav-link">Upwork</a>
